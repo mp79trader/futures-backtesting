@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Futures Backtesting System - Environment Setup Script
-# Autor: Pablo Ez. Moscardo
+# Autor: Quant Llama
 
 echo "🚀 Configurando el entorno de desarrollo..."
 

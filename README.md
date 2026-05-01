@@ -295,6 +295,6 @@ Para agregar nuevas estrategias:
 
 ---
 
-**Autor**: Pablo Ez. Moscardo  
+**Autor**: Quant Llama  
 **Versión**: 1.1  
 **Fecha**: Mayo 2026

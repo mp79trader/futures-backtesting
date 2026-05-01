@@ -19,7 +19,7 @@ data/*.parquet
 !data/metadata.json
 
 # Results
-results/
+results/**/*
 !results/.gitkeep
 
 # IDEs and Editors
