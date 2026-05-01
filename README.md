@@ -18,7 +18,7 @@ Ver [CONVERTER_GUIDE.md](CONVERTER_GUIDE.md) para más detalles.
 futures-backtesting/
 ├── strategies/          # Estrategias de trading
 │   ├── dynobreak_strategy.py   # DynoBreak System v3.0
-│   └── __init__.py
+│   └── __init__.py 
 ├── utils/              # Utilidades
 │   ├── futures_config.py       # Configuración de contratos
 │   ├── data_loader.py          # Descarga de datos
