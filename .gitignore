@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ENV/
+__pypackages__/
+*.egg-info/
+dist/
+build/
+
+# Data files (keep metadata if any, but ignore large CSVs)
+data/*.csv
+data/*.parquet
+!data/metadata.json
+
+# Results
+results/
+!results/.gitkeep
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.*

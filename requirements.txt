@@ -1,0 +1,8 @@
+backtesting>=0.3.3
+pandas>=2.0.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+ta>=0.11.0
+yfinance>=0.2.0
+pandas-ta-openbb
+plotly>=5.14.0

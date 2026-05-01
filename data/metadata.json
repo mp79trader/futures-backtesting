@@ -1,0 +1,82 @@
+{
+  "MNQ_5m": {
+    "symbol": "MNQ",
+    "yahoo_symbol": "NQ=F",
+    "interval": "5m",
+    "last_update": "2025-11-09T22:41:29.129238",
+    "start_date": "2025-09-11T00:05:00",
+    "end_date": "2025-11-07T16:55:00",
+    "records": 11296,
+    "file": "data\\MNQ_5m_latest.csv"
+  },
+  "MES_5m": {
+    "symbol": "MES",
+    "yahoo_symbol": "ES=F",
+    "interval": "5m",
+    "last_update": "2025-11-09T15:16:53.065553",
+    "start_date": "2025-09-11T00:05:00",
+    "end_date": "2025-11-07T16:55:00",
+    "records": 11288,
+    "file": "data/MES_5m_latest.csv"
+  },
+  "MES_15m": {
+    "symbol": "MES",
+    "yahoo_symbol": "ES=F",
+    "interval": "15m",
+    "last_update": "2025-11-09T15:17:34.175095",
+    "start_date": "2025-09-11T00:00:00",
+    "end_date": "2025-11-07T16:45:00",
+    "records": 3790,
+    "file": "data/MES_15m_latest.csv"
+  },
+  "MES_1m": {
+    "symbol": "MES",
+    "yahoo_symbol": "ES=F",
+    "interval": "1m",
+    "last_update": "2025-11-09T15:19:25.381730",
+    "start_date": "2025-11-03T00:00:00",
+    "end_date": "2025-11-07T16:59:00",
+    "records": 6494,
+    "file": "data/MES_1m_latest.csv"
+  },
+  "MNQ_1m": {
+    "symbol": "MNQ",
+    "yahoo_symbol": "NQ=F",
+    "interval": "1m",
+    "last_update": "2025-11-09T22:41:51.167960",
+    "start_date": "2025-11-03T00:00:00",
+    "end_date": "2025-11-07T16:59:00",
+    "records": 6495,
+    "file": "data\\MNQ_1m_latest.csv"
+  },
+  "MNQ_15m": {
+    "symbol": "MNQ",
+    "yahoo_symbol": "NQ=F",
+    "interval": "15m",
+    "last_update": "2025-11-09T22:41:14.126284",
+    "start_date": "2025-09-11T00:00:00",
+    "end_date": "2025-11-07T16:45:00",
+    "records": 3794,
+    "file": "data\\MNQ_15m_latest.csv"
+  },
+  "MNQ_30m": {
+    "symbol": "MNQ",
+    "yahoo_symbol": "NQ=F",
+    "interval": "30m",
+    "last_update": "2025-11-09T22:19:26.270404",
+    "start_date": "2025-09-11T00:00:00",
+    "end_date": "2025-11-07T16:30:00",
+    "records": 1900,
+    "file": "data\\MNQ_30m_latest.csv"
+  },
+  "MNQ_1h": {
+    "symbol": "MNQ",
+    "yahoo_symbol": "NQ=F",
+    "interval": "1h",
+    "last_update": "2025-11-09T22:42:07.156039",
+    "start_date": "2023-11-12T18:00:00",
+    "end_date": "2025-11-07T16:00:00",
+    "records": 11403,
+    "file": "data\\MNQ_1h_latest.csv"
+  }
+}
